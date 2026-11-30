@@ -548,5 +548,85 @@
    1536
   ],
   "own": true
+ },
+ "ug-concrete-pour": {
+  "author": "UMARBEKOV GROUP",
+  "license": "фото заказчика",
+  "page": "",
+  "size": [
+   1280,
+   720
+  ],
+  "own": true
+ },
+ "ug-concrete-pump": {
+  "author": "UMARBEKOV GROUP",
+  "license": "фото заказчика",
+  "page": "",
+  "size": [
+   1280,
+   720
+  ],
+  "own": true
+ },
+ "ug-concrete-mesh": {
+  "author": "UMARBEKOV GROUP",
+  "license": "фото заказчика",
+  "page": "",
+  "size": [
+   1280,
+   591
+  ],
+  "own": true
+ },
+ "ug-concrete-wall": {
+  "author": "UMARBEKOV GROUP",
+  "license": "фото заказчика",
+  "page": "",
+  "size": [
+   1280,
+   591
+  ],
+  "own": true
+ },
+ "ug-metal-canopy": {
+  "author": "UMARBEKOV GROUP",
+  "license": "фото заказчика",
+  "page": "",
+  "size": [
+   600,
+   800
+  ],
+  "own": true
+ },
+ "ug-metal-frame": {
+  "author": "UMARBEKOV GROUP",
+  "license": "фото заказчика",
+  "page": "",
+  "size": [
+   720,
+   1280
+  ],
+  "own": true
+ },
+ "ug-metal-truss": {
+  "author": "UMARBEKOV GROUP",
+  "license": "фото заказчика",
+  "page": "",
+  "size": [
+   720,
+   1280
+  ],
+  "own": true
+ },
+ "ug-metal-weld": {
+  "author": "UMARBEKOV GROUP",
+  "license": "фото заказчика",
+  "page": "",
+  "size": [
+   720,
+   1280
+  ],
+  "own": true
  }
 }
