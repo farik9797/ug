@@ -28,7 +28,7 @@ def icon(name, cls="i"):
 
 def img(slug, alt="", sizes="100vw", pos="50% 50%", eager=""):
     w, h = CREDITS[slug]["size"]
-    widths = [x for x in (960, 1600, 2400) if (IMG / f"{slug}-{x}.jpg").exists()]
+    widths = [x for x in (960, 1280, 1600, 2400) if (IMG / f"{slug}-{x}.jpg").exists()]
     srcset = ", ".join(f"assets/img/{slug}-{x}.jpg {x}w" for x in widths)
     src = f"assets/img/{slug}-{1600 if 1600 in widths else widths[-1]}.jpg"
     load = 'fetchpriority="high"' if eager else 'loading="lazy" decoding="async"'
@@ -50,6 +50,8 @@ DIRS = {
     "net": ("service-net.html", "g-server", "Кабельные линии между стойками", "50% 50%", "11", "Инженерные сети", ""),
     "to": ("service-to.html", "g-ps-panel", "Приёмно-контрольный прибор пожарной сигнализации", "50% 50%", "13", "Техническое обслуживание", ""),
     "build": ("service-build.html", "g-engineers", "Атриум здания с перекрытиями", "50% 45%", "12", "Общестроительные работы", ""),
+    "concrete": ("service-concrete.html", "ug-concrete-pour", "Заливка бетона по арматурной сетке на стоянке", "50% 50%", "14", "Бетонирование площадок", ""),
+    "metal": ("service-metal.html", "ug-metal-canopy", "Каркас навеса вдоль склада", "50% 40%", "15", "Металлоконструкции и навесы", ""),
 }
 
 
