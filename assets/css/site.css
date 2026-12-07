@@ -24,7 +24,7 @@ main { display: block; }
 .i { width: 20px; height: 20px; flex-shrink: 0; stroke-width: 1.5; }
 .skip { position: absolute; left: var(--space-md); top: var(--space-md); z-index: var(--z-tooltip); padding: var(--space-xs) var(--space-md); background: var(--color-accent); color: var(--color-ink); transform: translateY(-200%); }
 .skip:focus-visible { transform: none; }
-:root { --gold-text: var(--color-accent-ink); --line: var(--color-rule); --text-2: var(--color-ink-2); }
+:root { --color-fire: oklch(63% 0.22 27); --gold-text: var(--color-accent-ink); --line: var(--color-rule); --text-2: var(--color-ink-2); }
 .dark { background: var(--color-night); color: var(--color-on-night); --gold-text: var(--color-accent); --color-focus: var(--color-accent); --line: var(--color-rule-night); --text-2: var(--color-on-night-2); }
 .dark :focus-visible { outline-color: var(--color-accent); }
 iframe:focus, iframe:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
@@ -149,6 +149,11 @@ figure { margin: 0; }
 .plan__valve, .plan__cyl { fill: var(--color-accent); }
 .plan__head { fill: var(--color-night); stroke: var(--color-accent); stroke-width: 1.5; }
 .plan__nozzle { stroke: var(--color-accent); stroke-width: 2; }
+/* пожарная сигнализация на схеме — красным, по просьбе клиента */
+.plan__sys[data-sys="ps"] .plan__det { fill: var(--color-fire); stroke: var(--color-fire); }
+.pin[data-sys="ps"] .pin__dot { border-color: var(--color-fire); color: var(--color-fire); }
+.pin[data-sys="ps"] a:hover .pin__dot, .pin[data-sys="ps"] a:focus-visible .pin__dot, [data-active] .pin[data-sys="ps"].is-on .pin__dot { background: var(--color-fire); color: #fff; }
+.pin[data-sys="ps"] a:hover .pin__lab, .pin[data-sys="ps"] a:focus-visible .pin__lab { border-color: var(--color-fire); color: var(--color-fire); }
 .plan__det { fill: var(--color-on-night); }
 .plan__spk { fill: none; stroke: var(--color-accent-2); stroke-width: 1.5; }
 .plan__exit { fill: none; stroke: var(--color-on-night); stroke-width: 1.2; }
@@ -964,3 +969,5 @@ body.modal-open { overflow: hidden; }
 .pal__b[aria-pressed="true"] { border-color: var(--color-accent); outline: 1px solid var(--color-ink); outline-offset: 1px; }
 .pal__b:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
 @media (max-width: 760px) { .pal { bottom: calc(var(--space-md) + 64px); } .pal__t { display: none; } }
+.inside__list li[data-sys="ps"] span { color: var(--color-fire); }
+.inside__list li[data-sys="ps"].is-on a, .inside__list li[data-sys="ps"] a:hover { color: var(--color-fire); }
