@@ -57,9 +57,9 @@ section { position: relative; }
 .hdr__in { display: flex; align-items: center; gap: var(--space-xl); height: var(--hdr-h); transition: transform var(--dur-long) var(--ease-out); }
 .brand { display: inline-flex; align-items: center; gap: var(--space-sm); color: var(--color-accent); text-decoration: none; flex-shrink: 0; }
 .brand__mark { display: block; width: 34px; height: 47px; }
-.brand__word { display: grid; gap: 3px; font-family: var(--font-body); font-weight: 600; text-transform: uppercase; line-height: 1; }
+.brand__word { display: flex; align-items: baseline; gap: 0.4em; font-family: var(--font-body); font-weight: 600; text-transform: uppercase; line-height: 1; }
 .brand__name { color: var(--color-on-night); font-size: 1rem; letter-spacing: 0.06em; }
-.brand__grp { color: var(--color-accent); font-size: 0.7rem; letter-spacing: 0.42em; }
+.brand__grp { color: var(--color-accent); font-size: 1rem; letter-spacing: 0.06em; }
 .nav { flex: 1; min-width: 0; }
 .nav__list { display: flex; gap: var(--space-lg); margin: 0; padding: 0; list-style: none; }
 .nav__link { position: relative; display: inline-flex; align-items: center; min-height: 44px; color: var(--color-on-night-2); font-size: var(--text-sm); text-decoration: none; transition: color var(--dur-short) var(--ease-out); }
