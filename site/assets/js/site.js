@@ -78,7 +78,7 @@
       const status = form.querySelector('[data-status]');
       const endpoint = form.dataset.endpoint;
       if (!endpoint) {
-        status.textContent = 'Форма пока не подключена, заявка не отправлена. Позвоните: +998 97 800-00-56 или напишите на umarbekov.group@mail.ru.';
+        status.textContent = 'Форма пока не подключена, заявка не отправлена. Позвоните: +998 97 800 00 56 или напишите на umarbekov.group@mail.ru.';
         return;
       }
       const submit = form.querySelector('[type="submit"]');
@@ -90,7 +90,7 @@
       fetch(endpoint, { method: 'POST', body: fd })
         .then((r) => r.json().catch(() => ({})).then((j) => { if (!r.ok || !j.ok) throw new Error(r.status); }))
         .then(() => { status.textContent = 'Заявка отправлена. Мы свяжемся с вами.'; form.reset(); const fl = form.querySelector('[data-file-label]'); if (fl) fl.textContent = 'Прикрепить техническое задание'; })
-        .catch(() => { status.textContent = 'Заявка не ушла. Позвоните: +998 97 800-00-56 или напишите на umarbekov.group@mail.ru.'; })
+        .catch(() => { status.textContent = 'Заявка не ушла. Позвоните: +998 97 800 00 56 или напишите на umarbekov.group@mail.ru.'; })
         .finally(() => submit.removeAttribute('aria-busy'));
     });
   });
