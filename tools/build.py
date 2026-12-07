@@ -257,7 +257,7 @@ ORG = {
     "legalName": "ООО «UMARBEKOV GROUP»", "url": SITE,
     "logo": SITE + "assets/logo/ug-04_minimal_eastern-gold.png",
     "image": SITE + "assets/img/ug-exterior-1600.jpg",
-    "telephone": "+998888000056", "email": "umarbekov.group@mail.ru",
+    "telephone": "+998978000056", "email": "umarbekov.group@mail.ru",
     "taxID": "311802238", "vatID": "326040261596",
     "address": {"@type": "PostalAddress", "streetAddress": "ул. Кичик Мирабад 2-берк, дом 3, МСГ «Хамид Сулаймонов»",
                 "addressLocality": "Ташкент", "addressRegion": "Яккасарайский район", "addressCountry": "UZ"},
