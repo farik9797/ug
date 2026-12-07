@@ -166,5 +166,5 @@
 
 ## 07.12 — UMR GROUP
 - Клиент уточнил название: **UMR GROUP** (не UM GROUP). Заменено во всех текстах, title/desc, JSON-LD, шапке (`UMR` + `Group`), подвале, блоке партнёра, worker. В `ALLOWED_ORIGINS` worker добавлен umrgroup.uz.
-- Alt фото здания нейтральный («Здание с вывеской компании вечером»): на ug-exterior / ug-building вывеска ещё «UM GROUP» — перегенерировать в Flow.
+- Alt фото здания нейтральный («Здание с вывеской компании вечером»): на ug-exterior / ug-building вывеска «UMR GROUP» (Flow, исходник `_src/flow-1207/ug-exterior-umrgroup.jpg`), alt снова с названием.
 - В отчёте `otchet-2026-12-07.txt` (ещё «UM GROUP») — поправить перед отправкой, если не отправлен.
