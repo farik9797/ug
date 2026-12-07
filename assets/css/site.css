@@ -413,6 +413,7 @@ figure { margin: 0; }
 .ftr { background: var(--color-night); color: var(--color-on-night-2); padding-block: var(--space-3xl) var(--space-xl); border-top: 1px solid var(--color-rule-night); }
 .ftr__top { display: grid; grid-template-columns: minmax(0, 4fr) repeat(3, minmax(0, 2.6fr)); gap: var(--gap-columns); padding-bottom: var(--space-2xl); }
 .ftr__brand { display: grid; gap: var(--space-md); justify-items: start; align-content: start; }
+.ftr__logo { display: grid; justify-items: center; gap: var(--space-md); }
 .ftr__emblem { width: 72px; height: auto; }
 .ftr__wordmark { color: var(--color-on-night); font: 600 1.125rem/1 var(--font-body); text-transform: uppercase; letter-spacing: 0.06em; }
 .ftr__about { max-width: 38ch; font-size: var(--text-sm); }
@@ -635,8 +636,8 @@ figure { margin: 0; }
 .partner__text h2 { font-size: var(--text-2xl); }
 .partner__text p { color: var(--color-ink-2); max-width: 38ch; }
 .partner__brand { display: grid; justify-items: center; align-content: center; gap: var(--space-sm); padding: var(--space-xl); clip-path: polygon(12% 0, 100% 0, 100% 100%, 0 100%); text-align: center; }
-.partner__brand img { width: 140px; height: auto; }
-.partner__wordmark { color: var(--color-accent); font: 500 1.25rem/1 var(--font-display); text-transform: uppercase; letter-spacing: 0.14em; }
+.partner__brand img { width: 80px; height: auto; }
+.partner__wordmark { color: var(--color-accent); font: 600 1.25rem/1 var(--font-body); text-transform: uppercase; letter-spacing: 0.08em; }
 .partner__tag { color: var(--color-on-night-2); font-size: var(--text-sm); }
 
 /* новости на светлом */
@@ -848,7 +849,7 @@ figure { margin: 0; }
   .partner__photo { min-height: 0; height: 220px; clip-path: polygon(0 0, 100% 0, 100% 84%, 0 100%); }
   .partner__text { padding: var(--space-lg) var(--gutter) var(--space-xl); }
   .partner__brand { flex-direction: row; display: flex; justify-content: flex-start; align-items: center; gap: var(--space-md); padding: var(--space-md) var(--gutter); text-align: left; clip-path: none; }
-  .partner__brand img { width: 64px; }
+  .partner__brand img { width: 40px; }
   .partner__brand .partner__wordmark { font-size: 1rem; }
 
   /* Финальная полоса */
