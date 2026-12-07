@@ -341,7 +341,7 @@ def main():
         out = out.replace("{{page}}", page.stem).replace("{{ver}}", VER)
         out = out.replace("{{hdr_mode}}", meta.get("hdr", "solid"))
         seq_attr = ""
-        for key, d in (("d", "fly-1920"), ("m", "fly-960")):
+        for key, d in (("d", "fly-1920"), ("m", "fly-m")):
             mf = OUT / "assets" / d / "manifest.json"
             if mf.exists():
                 mj = json.loads(mf.read_text())
