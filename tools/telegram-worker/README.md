@@ -24,5 +24,5 @@ npx wrangler deploy                    # выдаст адрес https://ug-lead
 ## Важно
 - Ответ `{ok:true}` только если Telegram подтвердил доставку; иначе сайт покажет «Заявка не ушла» и телефон.
 - Если группу превратят в супергруппу, её ID меняется. Посредник сам повторит отправку на новый ID и запишет в лог `chat migrated` — обновите CHAT_IDS.
-- Разрешённые сайты — `ALLOWED_ORIGINS` в wrangler.toml (превью GitHub Pages, umgroup.uz, localhost).
+- Разрешённые сайты — `ALLOWED_ORIGINS` в wrangler.toml (превью GitHub Pages, umgroup.uz, umrgroup.uz, localhost).
 - На WordPress то же самое сделает PHP-обработчик в теме/mu-plugin (токен в wp-config).

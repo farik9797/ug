@@ -1,4 +1,4 @@
-# PROGRESS — UM GROUP (ООО «UMARBEKOV GROUP»)
+# PROGRESS — UMR GROUP (ООО «UMARBEKOV GROUP»)
 
 > Рабочая память между сессиями. Читать в начале каждой сессии.
 
@@ -163,3 +163,8 @@
 - Ещё тёмные (не меняли, спросили клиента): g-detector, g-exit, g-os-pir, g-access, g-hvac, g-sks, g-smart, g-camera.
 - Уточнить у клиента: переименовано ли ООО в UM GROUP (тогда менять реквизиты).
 
+
+## 07.12 — UMR GROUP
+- Клиент уточнил название: **UMR GROUP** (не UM GROUP). Заменено во всех текстах, title/desc, JSON-LD, шапке (`UMR` + `Group`), подвале, блоке партнёра, worker. В `ALLOWED_ORIGINS` worker добавлен umrgroup.uz.
+- Alt фото здания нейтральный («Здание с вывеской компании вечером»): на ug-exterior / ug-building вывеска ещё «UM GROUP» — перегенерировать в Flow.
+- В отчёте `otchet-2026-12-07.txt` (ещё «UM GROUP») — поправить перед отправкой, если не отправлен.

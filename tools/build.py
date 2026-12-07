@@ -253,7 +253,7 @@ def render(text, meta):
 SITE = CONFIG.get("site_url", "").rstrip("/") + "/"
 ORG_ID = SITE + "#org"
 ORG = {
-    "@type": "LocalBusiness", "@id": ORG_ID, "name": "UM GROUP",
+    "@type": "LocalBusiness", "@id": ORG_ID, "name": "UMR GROUP",
     "legalName": "ООО «UMARBEKOV GROUP»", "url": SITE,
     "logo": SITE + "assets/logo/ug-mark-dark.svg",
     "image": SITE + "assets/img/ug-exterior-1600.jpg",
@@ -304,7 +304,7 @@ def seo_head(name, meta, body):
             {"@type": "Question", "name": strip(q), "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q, a in faq]})
     head = [f'<link rel="canonical" href="{url}">',
             '<meta property="og:type" content="website">', '<meta property="og:locale" content="ru_RU">',
-            '<meta property="og:site_name" content="UM GROUP">',
+            '<meta property="og:site_name" content="UMR GROUP">',
             f'<meta property="og:title" content="{html.escape(meta["title"], quote=True)}">',
             f'<meta property="og:description" content="{html.escape(meta["desc"], quote=True)}">',
             f'<meta property="og:url" content="{url}">', f'<meta property="og:image" content="{img}">']

@@ -1,5 +1,5 @@
 /**
- * UM GROUP: заявки с сайта → Telegram.
+ * UMR GROUP: заявки с сайта → Telegram.
  * Cloudflare Worker. Токен бота хранится в секрете BOT_TOKEN, на сайте его нет.
  *
  * Переменные (wrangler.toml / секреты):
@@ -71,7 +71,7 @@ export default {
       ['Комментарий', clip(fd.get('comment'), 2000)],
       ['Откуда', clip(fd.get('source'), 200)],
     ].filter(([, v]) => v);
-    const text = '<b>Заявка с сайта UM GROUP</b>\n\n' + rows.map(([k, v]) => `<b>${esc(k)}:</b> ${esc(v)}`).join('\n');
+    const text = '<b>Заявка с сайта UMR GROUP</b>\n\n' + rows.map(([k, v]) => `<b>${esc(k)}:</b> ${esc(v)}`).join('\n');
 
     let file = fd.get('tz');
     if (!(file && typeof file === 'object' && file.size > 0)) file = null;
